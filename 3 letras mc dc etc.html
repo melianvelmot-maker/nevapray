@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>⚠️ SISTEMA COMPROMETIDO</title>
+    <style>
+        body { background: black; color: #00ff00; font-family: 'Courier New', monospace; text-align: center; padding-top: 20%; }
+        .glitch { animation: flicker 0.5s infinite; }
+        @keyframes flicker { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+    </style>
+</head>
+<body>
+    <h1 class="glitch">🔓 ACCESO CONCEDIDO</h1>
+    <p>Recopilando datos del sistema...</p>
+    <p id="contador">5</p>
+    <p>No apagues el PC.</p>
+    <script>
+        let seg = 5;
+        const timer = setInterval(() => {
+            seg--;
+            document.getElementById('contador').innerText = seg;
+            if (seg === 0) {
+                clearInterval(timer);
+                window.open('https://www.youtube.com/watch?v=dQw4w9WgXcQ', '_blank'); // Rick Roll
+                document.body.innerHTML = '<h1 style="color:red;">BROMA, NO PASÓ NADA 😂</h1>';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
